@@ -1,6 +1,6 @@
 # 💻 Programming Through Problem Solving — Self-Learning Module
 
-> **Coursework & Self-Learning Repository** covering C fundamentals, AI-assisted debugging, file I/O (`student.txt` and `class_records.txt`), and GitHub version control for **Programming Through Problem Solving (PPS)**.
+> **Welcome to my repository for the **Programming Through Problem Solving (PPS)** coursework! This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.**.
 
 ---
 
