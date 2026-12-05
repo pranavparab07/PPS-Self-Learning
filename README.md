@@ -1,25 +1,25 @@
 # 💻 Programming Through Problem Solving - Self Learning Module
 
-This repository holds my C programs and self-learning work for **Programming Through Problem Solving (PPS)**, covering AI-assisted debugging, file handling in C, and GitHub version control[cite: 23].
+This repository holds my C programs and self-learning work for **Programming Through Problem Solving (PPS)**, covering AI-assisted debugging, file handling in C, and GitHub version control[cite: 23, 31].
 
 ## 🧑‍🎓 Student Details
 
 - **Student Name:** Pranav Waman Parab
 - **Roll Number:** 113
-- **Course:** Programming Through Problem Solving (PPS)[cite: 23]
+- **Course:** Programming Through Problem Solving (PPS)[cite: 23, 31]
 - **Department & Batch:** Computer Science and Engineering (CSE) — First Year, Division A, Batch A5
 - **Institution:** D.Y. Patil College of Engineering and Technology (DYPCET), Kolhapur
-- **Academic Year:** 2026-2027[cite: 23]
-- **Repository:** https://github.com/<your-github-username>/PPS-Self-Learning[cite: 23]
+- **Academic Year:** 2026-2027[cite: 23, 31]
+- **Repository:** https://github.com/pranavparab07/PPS-Self-Learning[cite: 23, 31]
 
 ## 📁 Repository Structure
 
-- `assignment1_a.c` - Syntax error fix (missing `;` and `&`)[cite: 9, 30]
-- `assignment1_b.c` - Logical error fix (`=` vs `>=`)[cite: 9, 30]
-- `assignment1_c.c` - Infinite loop fix (`count++` → `count--`)[cite: 9, 30]
-- `assignment2.c` - Basic File I/O (Write & Read)[cite: 9, 30]
-- `assignment3.c` - Multiple Student Records Handling via Loops[cite: 9, 30]
-- `assignment5.c` - AI-commented version of Assignment 3[cite: 9, 30]
+- `assignment1_a.c` - Syntax error fix (missing `;` and `&`)[cite: 9, 30, 31]
+- `assignment1_b.c` - Logical error fix (`=` vs `>=`)[cite: 9, 30, 31]
+- `assignment1_c.c` - Infinite loop fix (`count++` → `count--`)[cite: 9, 30, 31]
+- `assignment2.c` - Basic File I/O (Write & Read)[cite: 9, 30, 31]
+- `assignment3.c` - Multiple Student Records Handling via Loops[cite: 9, 30, 31]
+- `assignment5.c` - AI-commented version of Assignment 3 *(to be uploaded)*[cite: 9, 30, 31]
 
 ## ▶️ How to Run
 
@@ -39,7 +39,7 @@ Count: 3
 Count: 2
 Count: 1
 Done!
-```[cite: 6]
+```[cite: 6, 31]
 
 ### Assignment 2 — Single Record File Write & Read (`assignment2.c` → `student.txt`)
 ```text
