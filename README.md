@@ -31,10 +31,4 @@
 
 ---
 
-## ▶️ How to Compile and Run
 
-Compile any program with `gcc` and execute the resulting binary:
-
-```bash
-gcc assignment2.c -o assignment2
-./assignment2
